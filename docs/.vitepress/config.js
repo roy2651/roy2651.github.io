@@ -1,10 +1,14 @@
 module.exports = {
   title: "十块钱",
   description: "十块钱的博客",
-  head: [["link", { rel: "icon", href: "/favicon.ico" }]],
+  head: [
+    ["link", { rel: "icon", href: "/favicon.ico", sizes: "16x16 32x32 48x48 64x64" }],
+    ["link", { rel: "icon", href: "/logo.svg", type: "image/svg+xml", sizes: "any" }],
+    ["link", { rel: "apple-touch-icon", href: "/logo.png" }],
+  ],
   lastUpdated: true,
   themeConfig: {
-    logo: "/logo.png",
+    logo: "/logo.svg",
     nav: [
       { text: "首页", link: "/" },
       { text: "杂记", link: "/notes/feishu" },

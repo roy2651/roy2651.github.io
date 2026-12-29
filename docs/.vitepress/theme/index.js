@@ -1,6 +1,7 @@
 // .vitepress/theme/index.js
 
 import DefaultTheme from "vitepress/theme";
+import "./brand.css";
 import "element-plus/dist/index.css";
 import zhCn from "element-plus/dist/locale/zh-cn.mjs";
 export default {

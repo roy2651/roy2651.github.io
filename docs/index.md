@@ -3,6 +3,9 @@ layout: home
 
 hero:
   text: 十块钱的个人博客
+  image:
+    src: /logo.svg
+    alt: 十块钱
   actions:
     - theme: brand
       text: Element学习
