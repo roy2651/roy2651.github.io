@@ -1,0 +1,19 @@
+.github/workflows/doc.yml
+  s_0648073bccbd40::t_cb1855ba5c1d87 1,8-11,13,15-16,18-22,26-32,34-45,47-66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "634e039c57e032db6207450bfc11cc45f3ea1bd3",
+  "prompts": {},
+  "sessions": {
+    "s_0648073bccbd40": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c198-7133-7772-bf0e-bb402f1f550b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "roy2651 <14157170+roy2651@users.noreply.github.com>"
+    }
+  }
+}
