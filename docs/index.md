@@ -30,5 +30,5 @@ features:
   - icon: 🚀
     title: 梯子
     details: 好用的梯子网站推荐
-    link: https://w1.v2free.cc/auth/register?code=hn3F
+    link: https://w1.soxo.top/auth/register?code=hn3F
 ---
