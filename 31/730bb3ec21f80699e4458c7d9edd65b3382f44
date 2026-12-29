@@ -1,0 +1,19 @@
+docs/index.md
+  s_0648073bccbd40::t_f4f6ed249badfb 33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "31730bb3ec21f80699e4458c7d9edd65b3382f44",
+  "prompts": {},
+  "sessions": {
+    "s_0648073bccbd40": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c198-7133-7772-bf0e-bb402f1f550b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "十块钱 <hjh22343@ly.com>"
+    }
+  }
+}
