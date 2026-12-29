@@ -1,3 +1,11 @@
+---
+title: 用 Docker 部署 Node.js 项目
+date: '2022-10-27'
+category: Node.js
+tag: Docker
+pick: true
+---
+
 # NodeJS docker部署
 ## docker
 

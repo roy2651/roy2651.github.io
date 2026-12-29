@@ -1,3 +1,11 @@
+---
+title: Vue 3 接入 FullCalendar 日历
+date: '2022-11-16'
+category: 前端
+tag: Vue 3
+pick: true
+---
+
 # FullCalendar
 
 之前我们介绍了一遍关于 `Element`的关于 [Calendar](../examples/calendar.md) 的文章，这个组件非常的简单，关于一些日历的操作无法执行，现在我们来看看这个 FullCalendar 这个日历插件

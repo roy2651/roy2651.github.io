@@ -1,3 +1,11 @@
+---
+title: Three.js 入门，画一个能动的长方体
+date: '2022-11-08'
+category: 前端
+tag: Three.js
+pick: true
+---
+
 # 什么是 Three.js
 
 Three.js 是基于原生 WebGL 封装运行的三维引擎，在所有 WebGL 引擎中，Three.js 是国内文资料最多、使用最广泛的三维引擎。

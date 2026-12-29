@@ -1,4 +1,8 @@
 ---
+title: 用 Tauri 和 React 做了个 B 站音乐播放器 bMuisc
+date: '2026-12-29'
+category: 项目
+tag: Tauri
 description: 用 Tauri 2、React 和 Rust 做一个 B 站桌面音乐播放器。以一场演唱会为例，看看怎么把分 P 存进歌单、连续播放，再带着进度跳回原视频。
 ---
 
