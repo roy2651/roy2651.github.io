@@ -1,26 +1,66 @@
-name: build to my github
+name: Publish blog
 
 on:
   push:
     branches:
       - master
 
+concurrency:
+  group: publish-blog
+  cancel-in-progress: false
+
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
-      - uses: actions/checkout@v2
-      - uses: actions/setup-node@v3
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v6
         with:
           node-version: 22
       - run: yarn install
-      - name: Build
-        run: yarn docs:build
-
-      # - name: CreateTag
-      #   run git tag -a
-      - name: Deploy
-        uses: peaceiris/actions-gh-pages@v3
+      - run: yarn docs:build
+      - uses: actions/upload-artifact@v6
         with:
-          github_token: ${{ secrets.ACTION_SECERT }}
-          publish_dir: docs/.vitepress/dist
+          name: blog
+          path: docs/.vitepress/dist/
+          if-no-files-found: error
+          retention-days: 1
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: gh-pages
+          path: site
+      - uses: actions/download-artifact@v7
+        with:
+          name: blog
+          path: dist
+      - name: Publish static files
+        run: |
+          test -s dist/index.html
+          test -d dist/assets
+          rsync -a --delete --exclude=/.git --exclude=/CNAME --exclude=/.nojekyll dist/ site/
+          cd site
+          git config user.name roy2651
+          git config user.email 14157170+roy2651@users.noreply.github.com
+          git add --all
+          if ! git diff --cached --quiet; then
+            git commit -m "Deploy $GITHUB_SHA"
+            git push origin HEAD:gh-pages
+          fi
+      # Pushes made with GITHUB_TOKEN do not trigger a Pages build.
+      - name: Request Pages build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
