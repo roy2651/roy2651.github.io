@@ -1,0 +1,29 @@
+docs/.vitepress/config.js
+  s_0648073bccbd40::t_3d3449a290fa96 4-8,11
+docs/index.md
+  s_0648073bccbd40::t_3d3449a290fa96 6-8
+docs/public/logo.svg
+  s_0648073bccbd40::t_3d3449a290fa96 1-12,14-15,17-18
+  s_0648073bccbd40::t_9c23ba8dea36a2 13,16
+docs/.vitepress/theme/index.js
+  s_0648073bccbd40::t_3d3449a290fa96 4
+docs/.vitepress/theme/brand.css
+  s_0648073bccbd40::t_3d3449a290fa96 1-5,7-10,13-14
+  s_0648073bccbd40::t_9c23ba8dea36a2 6,11-12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e86c45e18fbe89b193c8204b8c500522ae0c5f10",
+  "prompts": {},
+  "sessions": {
+    "s_0648073bccbd40": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c198-7133-7772-bf0e-bb402f1f550b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "roy2651 <14157170+roy2651@users.noreply.github.com>"
+    }
+  }
+}
