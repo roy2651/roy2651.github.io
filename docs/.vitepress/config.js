@@ -11,6 +11,7 @@ module.exports = {
       {
         text: "前端",
         items: [
+          { text: "bMuisc 桌面音乐播放器", link: "/articles/bmuisc" },
           { text: "代码混淆", link: "/articles/obscure" },
           { text: "Docker部署", link: "/articles/docker" },
           { text: "FullCalendar", link: "/articles/fullCalendar" },
@@ -31,6 +32,12 @@ module.exports = {
     ],
     sidebar: {
       "/articles/": [
+        {
+          text: "项目实战",
+          items: [
+            { text: "bMuisc 桌面音乐播放器", link: "/articles/bmuisc" },
+          ],
+        },
         {
           text: "NodeJS教程",
           items: [

@@ -8,6 +8,9 @@ hero:
       text: Element学习
       link: /examples/button
     - theme: alt
+      text: bMuisc 开发笔记
+      link: /articles/bmuisc
+    - theme: alt
       text: 个人Gitee
       link: https://gitee.com/roy2651
 
