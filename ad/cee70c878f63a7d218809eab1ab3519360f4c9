@@ -1,0 +1,29 @@
+docs/.vitepress/config.js
+  s_0648073bccbd40::t_c49c500277a217 14,35-40
+docs/articles/bmuisc.md
+  s_0648073bccbd40::t_f6fd0aafb30d91 2,25,47,65,76,78,92,95
+  s_0648073bccbd40::t_4e3c0e70a68058 15,45,58,62
+  s_0648073bccbd40::t_8e69e1deb7608f 1,3-14,16-24,26-44,46,48-57,59-61,63-64,66-75,77,79-91,93-94,96-130
+docs/index.md
+  s_0648073bccbd40::t_c49c500277a217 11-12
+  s_0648073bccbd40::t_a830e74816828a 10
+docs/articles/BmuiscJump.vue
+  s_0648073bccbd40::t_4e3c0e70a68058 41,55,70
+  s_0648073bccbd40::t_4fc247fa200559 1-40,42-54,56-69,71-92
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "adcee70c878f63a7d218809eab1ab3519360f4c9",
+  "prompts": {},
+  "sessions": {
+    "s_0648073bccbd40": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c198-7133-7772-bf0e-bb402f1f550b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "十块钱 <hjh22343@ly.com>"
+    }
+  }
+}
