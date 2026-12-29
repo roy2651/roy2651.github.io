@@ -1,0 +1,75 @@
+docs/threejs/first.md
+  s_0648073bccbd40::t_faaa4708964d9a 1-8
+docs/examples/button.md
+  s_0648073bccbd40::t_faaa4708964d9a 1-7
+  s_0648073bccbd40::t_724522ff5d0829 16-20,22-24,34-41
+docs/.vitepress/theme/BlogLayout.vue
+  s_0648073bccbd40::t_83f0b804838ad0 7,10,37,40-41
+  s_0648073bccbd40::t_5f19deeff5ddf3 1-6,8-9,11-36,38-39,42-68
+docs/.vitepress/theme/brand.css
+  s_0648073bccbd40::t_4a4444ced04269 2-9,11-74,76-83,85-86,88-157
+docs/.vitepress/theme/Feature.vue
+  s_0648073bccbd40::t_5f19deeff5ddf3 1-161
+docs/articles/bmuisc.md
+  s_0648073bccbd40::t_faaa4708964d9a 2-5
+docs/about.md
+  s_0648073bccbd40::t_662207172d3f38 1-21
+docs/.vitepress/theme/posts.data.mjs
+  s_0648073bccbd40::t_662207172d3f38 1-5,10-13
+  s_0648073bccbd40::t_83f0b804838ad0 6-9
+docs/index.md
+  s_0648073bccbd40::t_662207172d3f38 3-5,7-10,12-14
+docs/archives.md
+  s_0648073bccbd40::t_662207172d3f38 1-11
+docs/projects.md
+  s_0648073bccbd40::t_662207172d3f38 1-16
+docs/articles/docker.md
+  s_0648073bccbd40::t_faaa4708964d9a 1-4,6-8
+  s_0648073bccbd40::t_724522ff5d0829 5
+docs/notes/feishu.md
+  s_0648073bccbd40::t_faaa4708964d9a 1-6,8-9
+  s_0648073bccbd40::t_83f0b804838ad0 10-13,17-43
+docs/.vitepress/config.js
+  s_0648073bccbd40::t_175137bf21d61d 14
+  s_0648073bccbd40::t_620c446f7fe79d 13
+  s_0648073bccbd40::t_662207172d3f38 2-4,6-8,10,18-21,23-27,30
+  s_77b7cd2084b2f6::t_c04a9228828bce 11-12
+docs/.vitepress/theme/index.js
+  s_0648073bccbd40::t_662207172d3f38 1-3,6-8
+docs/examples/calendar.md
+  s_0648073bccbd40::t_83f0b804838ad0 14,33-40
+  s_0648073bccbd40::t_faaa4708964d9a 1-7,59
+  s_0648073bccbd40::t_724522ff5d0829 15-19,23-28,31-32,41-46,54-55
+docs/articles/fullCalendar.md
+  s_0648073bccbd40::t_faaa4708964d9a 1-8,105
+docs/.vitepress/theme/PostList.vue
+  s_0648073bccbd40::t_4a4444ced04269 1-117
+docs/articles/obscure.md
+  s_0648073bccbd40::t_faaa4708964d9a 1-6,113
+docs/.vitepress/theme/BlogIcon.vue
+  s_0648073bccbd40::t_5f19deeff5ddf3 1-23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5a821350ef4139eab40557288733aea7980cb661",
+  "prompts": {},
+  "sessions": {
+    "s_0648073bccbd40": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c198-7133-7772-bf0e-bb402f1f550b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "roy2651 <14157170+roy2651@users.noreply.github.com>"
+    },
+    "s_77b7cd2084b2f6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c1b9-4d86-7790-86ab-253cde5ce585",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "roy2651 <14157170+roy2651@users.noreply.github.com>"
+    }
+  }
+}
