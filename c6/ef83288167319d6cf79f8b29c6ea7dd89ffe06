@@ -1,0 +1,30 @@
+docs/.vitepress/theme/BtvProject.vue
+  s_77b7cd2084b2f6::t_e03ce03b15961b 1-108
+docs/public/btv/btv.svg
+  s_77b7cd2084b2f6::t_e03ce03b15961b 1-9
+docs/.vitepress/theme/BlogLayout.vue
+  s_77b7cd2084b2f6::t_e03ce03b15961b 11-14
+docs/projects/btv.md
+  s_77b7cd2084b2f6::t_e03ce03b15961b 1-11
+docs/projects.md
+  s_77b7cd2084b2f6::t_e03ce03b15961b 4,8,17
+  s_77b7cd2084b2f6::t_4e27f773c7ba0d 18
+docs/articles/btv.md
+  s_77b7cd2084b2f6::t_e03ce03b15961b 1-48
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c6ef83288167319d6cf79f8b29c6ea7dd89ffe06",
+  "prompts": {},
+  "sessions": {
+    "s_77b7cd2084b2f6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c1b9-4d86-7790-86ab-253cde5ce585",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "roy2651 <14157170+roy2651@users.noreply.github.com>"
+    }
+  }
+}
