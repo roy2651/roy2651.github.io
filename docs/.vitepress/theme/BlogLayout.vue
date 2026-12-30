@@ -8,7 +8,10 @@ const { page, theme, site, isDark } = useData()
 const path = computed(() => '/' + page.value.relativePath.replace(/index\.md$/, '').replace(/\.md$/, '.html'))
 const index = computed(() => posts.findIndex(post => post.url === path.value))
 const article = computed(() => posts[index.value])
-const current = computed(() => index.value < 0 ? path.value : '/archives.html')
+const current = computed(() => {
+  if (path.value.startsWith('/projects/')) return '/projects.html'
+  return index.value < 0 ? path.value : '/archives.html'
+})
 </script>
 
 <template>
