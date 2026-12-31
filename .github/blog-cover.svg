@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="264" viewBox="0 0 1080 264">
+  <title>十块钱 · roy2651.github.io</title>
+  <desc>十字金币旁，一台电视、一只遥控器和一张黑胶唱片分别呼应 bTV 和 bMuisc。</desc>
+  <defs>
+    <linearGradient id="paper" x2="1" y2=".17">
+      <stop stop-color="#fff7e1"/>
+      <stop offset=".36" stop-color="#fffaf3"/>
+      <stop offset=".73" stop-color="#e4dbff"/>
+      <stop offset="1" stop-color="#fac6dd"/>
+    </linearGradient>
+    <linearGradient id="gold" x1=".25" y1="0" x2=".75" y2="1">
+      <stop stop-color="#ffef92"/>
+      <stop offset=".55" stop-color="#ffd152"/>
+      <stop offset="1" stop-color="#ffb32b"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2=".2" y2="1">
+      <stop stop-color="#8b77ee"/>
+      <stop offset=".48" stop-color="#ee98c5"/>
+      <stop offset=".79" stop-color="#ffcf94"/>
+    </linearGradient>
+    <pattern id="dots" width="11" height="11" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r="1" fill="#63588b" opacity=".16"/>
+    </pattern>
+    <clipPath id="screen"><rect x="10" y="10" width="260" height="144" rx="10"/></clipPath>
+    <path id="spark" d="M0 -24Q4 -4 21 0Q4 3 0 24Q-4 4 -21 0Q-4 -4 0 -24Z"
+      stroke="#202346" stroke-width="3.2" stroke-linejoin="round"/>
+  </defs>
+
+  <rect width="1080" height="264" rx="26" fill="url(#paper)"/>
+  <path d="M425 264 577 0H1054Q1080 0 1080 26V238Q1080 264 1054 264Z" fill="url(#dots)"/>
+
+  <!-- The site's coin mark, inline so the cover works on GitHub's image host. -->
+  <g transform="translate(60 72) scale(1.84)" fill="#202346">
+    <circle cx="32" cy="33" r="30.5"/>
+    <circle cx="32" cy="30.5" r="29" fill="#ffa629" stroke="#202346" stroke-width="2.6"/>
+    <path d="M8.7 16.9A27 27 0 0 1 32 3.5" stroke="#fff5bc" stroke-width="2" stroke-linecap="round" fill="none"/>
+    <circle cx="32" cy="30.5" r="25" fill="url(#gold)"/>
+    <path fill-rule="evenodd" d="M25.7 10.2Q27.9 8.9 37.9 12.4L36.9 22.6L47 21.2Q49.9 20.7 54.2 27.4Q54.4 29 51.5 29.3L36.5 30.8L35.7 47Q35.1 51.2 32.8 53.1Q30.2 53.5 28.2 47.4L27.7 31.6L16.3 33.2Q13.5 33.5 10 25.9L27.4 23.8Q27.6 15.2 25.7 10.2ZM29.6 24.7V30L34.8 29.45V24.1Z"/>
+    <path d="M53 2Q54.6 9.4 62 11Q54.6 12.6 53 20Q51.4 12.6 44 11Q51.4 9.4 53 2Z" fill="#fff9cc" stroke="#202346" stroke-width="2.2" stroke-linejoin="round"/>
+  </g>
+  <path d="M199 133Q332 125 457 130L464 143Q341 139 201 150Z" fill="#ffcf4c"/>
+  <text x="198" y="137" font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,sans-serif" font-weight="900"
+    font-size="82" letter-spacing="6" fill="#202346">十块钱</text>
+  <text x="202" y="187" font-family="Menlo,Consolas,monospace" font-size="24" letter-spacing="1"
+    font-weight="bold" fill="#555274">roy2651.github.io</text>
+
+  <!-- Record and grooves -->
+  <g transform="translate(900 127) rotate(29)">
+    <circle cy="8" r="107" fill="#583367" opacity=".2"/>
+    <circle r="106" fill="#242139" stroke="#181629" stroke-width="4"/>
+    <path d="M0 0 -30 -101A105 105 0 0 1 30 -101L0 0 30 101A105 105 0 0 1 -30 101Z" fill="#514c69"/>
+    <g fill="none" stroke="#0d0d20" stroke-width="2.8" opacity=".6">
+      <circle r="100"/><circle r="94"/><circle r="88"/><circle r="82"/><circle r="76"/>
+      <circle r="70"/><circle r="64"/><circle r="58"/><circle r="52"/>
+    </g>
+    <circle r="43" fill="#ef80b3" stroke="#171627" stroke-width="4"/>
+    <circle r="35" fill="none" stroke="#ffb4d7" stroke-width="2"/>
+    <circle r="9" fill="#27233b"/><circle r="4" fill="#fadaed"/>
+  </g>
+
+  <!-- TV and playback progress -->
+  <g transform="translate(581 48) rotate(-6 140 82)">
+    <path d="M49 154 28 181M231 154 252 181" stroke="#202346" stroke-width="11" stroke-linecap="round"/>
+    <rect y="8" width="280" height="164" rx="19" fill="#17172e"/>
+    <rect width="280" height="164" rx="19" fill="#403c61" stroke="#202346" stroke-width="4"/>
+    <g clip-path="url(#screen)">
+      <rect x="10" y="10" width="260" height="144" fill="url(#sky)"/>
+      <circle cx="203" cy="88" r="31" fill="#ffecad"/>
+      <path d="M0 90 44 62 74 83 106 68 185 109 247 79 280 97V160H0Z" fill="#855caa"/>
+      <path d="M0 79 91 119 154 87 207 109 280 70V160H0Z" fill="#564284"/>
+      <path d="M0 107 75 95 164 132 280 102V160H0Z" fill="#302850"/>
+      <path d="M31 136H248" stroke="#9186aa" stroke-width="4" stroke-linecap="round"/>
+      <path d="M31 136H116" stroke="#ffd354" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="116" cy="136" r="6" fill="#ffd354"/>
+      <circle cx="140" cy="76" r="29" fill="#fff8e8"/>
+      <path d="M134 64 152 76 134 88Z" stroke="#282441" stroke-width="4" stroke-linejoin="round" fill="#282441"/>
+    </g>
+  </g>
+
+  <!-- Remote -->
+  <g transform="translate(540 85) rotate(15 29 76)" stroke="#202346" stroke-width="4">
+    <rect x="3" y="5" width="60" height="147" rx="23" fill="#796cb5"/>
+    <rect width="60" height="147" rx="23" fill="#d1c6ff"/>
+    <circle cx="30" cy="22" r="6" fill="#fc779e" stroke-width="3"/>
+    <circle cx="30" cy="61" r="23" fill="#363357"/>
+    <circle cx="30" cy="61" r="11" fill="url(#gold)" stroke-width="3"/>
+    <path d="M18 100H22M38 100H42M18 117H22M38 117H42" stroke-width="9" stroke-linecap="round"/>
+  </g>
+  <use href="#spark" transform="translate(548 54) rotate(-12) scale(.8)" fill="#ffcf43"/>
+  <use href="#spark" transform="translate(994 58) rotate(11) scale(1.2)" fill="#ffcf43"/>
+  <use href="#spark" transform="translate(1024 89) scale(.52)" fill="#fff7d8"/>
+  <path d="M891 202H904L911 188 919 217 927 177 934 225 943 192 950 209 959 197 965 202H985"
+    fill="none" stroke="#ffcf43" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>
