@@ -1,21 +1,27 @@
 ---
 layout: page
 title: 关于我
-description: 我是十块钱，平时写前端，也折腾桌面应用。
+description: 我是十块钱，一名全栈开发者。这里是我的记录空间，写开发笔记，也记日常所想。
 ---
 
-<div class="about-me">
+<article class="about-me">
+  <header class="profile">
+    <img src="/logo.svg" width="84" height="84" alt="">
+    <div>
+      <h1 id="我是十块钱。" tabindex="-1">我是十块钱。</h1>
+      <div class="byline">全栈开发者 · @roy2651</div>
+    </div>
+  </header>
 
-![十块钱](/logo.svg)
+这里是我的记录空间。平时写些开发笔记，偶尔也记下生活里冒出来的想法。
 
-# 我是十块钱。
+有些问题，隔几个月再碰到，只记得「上次解决过」。所以我习惯趁记忆还新鲜，把走过的弯路和最后管用的办法写下来。
 
-平时写前端，也折腾桌面应用。我习惯把做项目时碰到的问题和最后用上的办法记在这里，方便下次遇到时翻出来看看。
+写给以后的自己，也希望能帮到你。
 
-比如用 [Vue 写日历](/articles/fullCalendar)，用 [Three.js 画一个会动的长方体](/threejs/first)，还有为了只听一场演唱会里的几首歌，做了个桌面播放器 [bMuisc](/articles/bmuisc)。
-
-代码放在 [GitHub](https://github.com/roy2651) 和 [Gitee](https://gitee.com/roy2651)，账号都是 `roy2651`。
-
-[全部文章 →](/archives)
-
-</div>
+<nav class="profile-links" aria-label="文章和个人主页">
+  <a href="/archives.html">全部文章 →</a>
+  <a href="https://github.com/roy2651">GitHub ↗</a>
+  <a href="https://gitee.com/roy2651">Gitee ↗</a>
+</nav>
+</article>

@@ -1,7 +1,7 @@
 module.exports = {
   lang: 'zh-CN',
   title: '十块钱',
-  description: '十块钱的个人博客，记录前端开发、桌面应用和项目实践。',
+  description: '十块钱的记录空间，写全栈开发，也记日常所想。',
   head: [
     ['link', { rel: 'icon', href: '/favicon.ico', sizes: '16x16 32x32 48x48 64x64' }],
     ['link', { rel: 'icon', href: '/logo.svg', type: 'image/svg+xml', sizes: 'any' }],

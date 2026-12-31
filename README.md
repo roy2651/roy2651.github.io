@@ -7,7 +7,7 @@
   <a href="https://roy2651.github.io/about.html">关于我</a>
 </p>
 
-我是**十块钱**，平时写前端，也折腾电视和桌面应用。这里存着我的博客源码和开发笔记。有些例子可以直接在文章里试，比如给[日历](https://roy2651.github.io/examples/calendar.html)切换月份，或拖动鼠标看看 [Three.js 长方体](https://roy2651.github.io/threejs/first.html)的另一面。
+我是**十块钱**，一名全栈开发者。这里是我的记录空间，写开发笔记，也记日常所想。
 
 ## 从这两篇读起
 
