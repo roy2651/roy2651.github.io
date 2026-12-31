@@ -1,0 +1,27 @@
+docs/.vitepress/theme/brand.css
+  s_0648073bccbd40::t_d9c2593885fcba 137-153
+README.md
+  s_0648073bccbd40::t_d9c2593885fcba 10
+docs/.vitepress/config.js
+  s_0648073bccbd40::t_d9c2593885fcba 4
+docs/about.md
+  s_0648073bccbd40::t_472ed87e29064d 11
+  s_0648073bccbd40::t_87dba9cf654d04 18,20
+  s_0648073bccbd40::t_d9c2593885fcba 4,7-10,12-14,16,22-27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "ec7bb2f451b7094107e0e3e592c003b386784737",
+  "prompts": {},
+  "sessions": {
+    "s_0648073bccbd40": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c198-7133-7772-bf0e-bb402f1f550b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "roy2651 <14157170+roy2651@users.noreply.github.com>"
+    }
+  }
+}
